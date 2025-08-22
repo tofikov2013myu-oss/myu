@@ -1,0 +1,35 @@
+.body{
+    background-color: rgb(68, 68, 182);
+}
+.div{
+    text-align: center;
+    border: 2px solid rgb(53, 53, 113);
+    border-radius: 5px;
+    background-color: rgb(53, 53, 113); 
+    color: aliceblue;
+}
+.table, th, td{
+  text-align: center;
+    border-collapse: collapse;
+    border: 0.5px solid aliceblue;
+    
+}
+table{
+    width: 100%;
+}
+.he{
+    background-color: rgb(255, 98, 0);
+}
+.electro{
+    text-align: center;
+    border: 2px solid rgb(23, 23, 60);
+    border-radius: 5px;
+    background-color: rgb(23, 23, 60);
+    width: 300px;
+    height: 300px;
+    text-align: center;
+}
+.car{
+    background-color: rgb(23, 23, 60);
+}
+
